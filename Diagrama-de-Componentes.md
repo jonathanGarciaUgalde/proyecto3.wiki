@@ -1,1 +1,1 @@
-.
+![](https://github.com/jonathanGarciaUgalde/proyecto3/blob/master/Diagrama%20de%20componentesProyecto3.png)
