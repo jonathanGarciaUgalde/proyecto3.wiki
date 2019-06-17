@@ -1,1 +1,1 @@
-![](https://drive.google.com/drive/my-drive)
+![](https://github.com/jonathanGarciaUgalde/proyecto3/blob/master/Diagrama%20de%20Arquitectura%20.png)
